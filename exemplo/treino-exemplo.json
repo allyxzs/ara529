@@ -1,0 +1,603 @@
+{
+  "atleta": "Marina (fictícia)",
+  "idade": 34,
+  "pesoKg": 68,
+  "fcRepouso": 62,
+  "metaSessoesSemana": 3,
+  "sessoes": [
+    {
+      "data": "2026-11-30",
+      "duracaoMin": 55,
+      "met": 6,
+      "exercicios": [
+        {
+          "nome": "Agachamento livre",
+          "grupo": "pernas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 40,
+              "rpe": 7.5
+            },
+            {
+              "reps": 9,
+              "cargaKg": 40,
+              "rpe": 7.5
+            },
+            {
+              "reps": 8,
+              "cargaKg": 40,
+              "rpe": 8.0
+            }
+          ]
+        },
+        {
+          "nome": "Supino reto",
+          "grupo": "peito",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 30,
+              "rpe": 7.5
+            },
+            {
+              "reps": 9,
+              "cargaKg": 30,
+              "rpe": 7.5
+            },
+            {
+              "reps": 8,
+              "cargaKg": 30,
+              "rpe": 8.0
+            }
+          ]
+        },
+        {
+          "nome": "Remada curvada",
+          "grupo": "costas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 35,
+              "rpe": 7.5
+            },
+            {
+              "reps": 10,
+              "cargaKg": 35,
+              "rpe": 7.5
+            },
+            {
+              "reps": 9,
+              "cargaKg": 35,
+              "rpe": 8.0
+            }
+          ]
+        },
+        {
+          "nome": "Levantamento terra",
+          "grupo": "posterior",
+          "repsMin": 5,
+          "repsMax": 8,
+          "series": [
+            {
+              "reps": 6,
+              "cargaKg": 60,
+              "rpe": 8
+            },
+            {
+              "reps": 6,
+              "cargaKg": 60,
+              "rpe": 8
+            },
+            {
+              "reps": 5,
+              "cargaKg": 60,
+              "rpe": 8.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-12-02",
+      "duracaoMin": 58,
+      "met": 6,
+      "exercicios": [
+        {
+          "nome": "Agachamento livre",
+          "grupo": "pernas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 11,
+              "cargaKg": 40,
+              "rpe": 7.5
+            },
+            {
+              "reps": 10,
+              "cargaKg": 40,
+              "rpe": 7.5
+            },
+            {
+              "reps": 9,
+              "cargaKg": 40,
+              "rpe": 8.0
+            }
+          ]
+        },
+        {
+          "nome": "Supino reto",
+          "grupo": "peito",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 11,
+              "cargaKg": 30,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 30,
+              "rpe": 8
+            },
+            {
+              "reps": 9,
+              "cargaKg": 30,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Remada curvada",
+          "grupo": "costas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 11,
+              "cargaKg": 35,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 35,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 35,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Levantamento terra",
+          "grupo": "posterior",
+          "repsMin": 5,
+          "repsMax": 8,
+          "series": [
+            {
+              "reps": 7,
+              "cargaKg": 60,
+              "rpe": 8
+            },
+            {
+              "reps": 6,
+              "cargaKg": 60,
+              "rpe": 8
+            },
+            {
+              "reps": 6,
+              "cargaKg": 60,
+              "rpe": 8.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-12-04",
+      "duracaoMin": 60,
+      "met": 6,
+      "exercicios": [
+        {
+          "nome": "Agachamento livre",
+          "grupo": "pernas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 40,
+              "rpe": 8
+            },
+            {
+              "reps": 11,
+              "cargaKg": 40,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 40,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Supino reto",
+          "grupo": "peito",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 30,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 30,
+              "rpe": 8
+            },
+            {
+              "reps": 9,
+              "cargaKg": 30,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Remada curvada",
+          "grupo": "costas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 35,
+              "rpe": 8
+            },
+            {
+              "reps": 11,
+              "cargaKg": 35,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 35,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Levantamento terra",
+          "grupo": "posterior",
+          "repsMin": 5,
+          "repsMax": 8,
+          "series": [
+            {
+              "reps": 6,
+              "cargaKg": 65,
+              "rpe": 8.5
+            },
+            {
+              "reps": 5,
+              "cargaKg": 65,
+              "rpe": 8.5
+            },
+            {
+              "reps": 5,
+              "cargaKg": 65,
+              "rpe": 9.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-12-07",
+      "duracaoMin": 57,
+      "met": 6,
+      "exercicios": [
+        {
+          "nome": "Agachamento livre",
+          "grupo": "pernas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 42.5,
+              "rpe": 8
+            },
+            {
+              "reps": 9,
+              "cargaKg": 42.5,
+              "rpe": 8
+            },
+            {
+              "reps": 9,
+              "cargaKg": 42.5,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Supino reto",
+          "grupo": "peito",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 32.5,
+              "rpe": 8
+            },
+            {
+              "reps": 9,
+              "cargaKg": 32.5,
+              "rpe": 8
+            },
+            {
+              "reps": 8,
+              "cargaKg": 32.5,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Remada curvada",
+          "grupo": "costas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 37.5,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 37.5,
+              "rpe": 8
+            },
+            {
+              "reps": 9,
+              "cargaKg": 37.5,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Levantamento terra",
+          "grupo": "posterior",
+          "repsMin": 5,
+          "repsMax": 8,
+          "series": [
+            {
+              "reps": 7,
+              "cargaKg": 65,
+              "rpe": 8.5
+            },
+            {
+              "reps": 6,
+              "cargaKg": 65,
+              "rpe": 8.5
+            },
+            {
+              "reps": 5,
+              "cargaKg": 65,
+              "rpe": 9.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-12-09",
+      "duracaoMin": 59,
+      "met": 6,
+      "exercicios": [
+        {
+          "nome": "Agachamento livre",
+          "grupo": "pernas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 42.5,
+              "rpe": 8
+            },
+            {
+              "reps": 11,
+              "cargaKg": 42.5,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 42.5,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Supino reto",
+          "grupo": "peito",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 11,
+              "cargaKg": 32.5,
+              "rpe": 8.5
+            },
+            {
+              "reps": 10,
+              "cargaKg": 32.5,
+              "rpe": 8.5
+            },
+            {
+              "reps": 9,
+              "cargaKg": 32.5,
+              "rpe": 9.0
+            }
+          ]
+        },
+        {
+          "nome": "Remada curvada",
+          "grupo": "costas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 37.5,
+              "rpe": 8
+            },
+            {
+              "reps": 11,
+              "cargaKg": 37.5,
+              "rpe": 8
+            },
+            {
+              "reps": 11,
+              "cargaKg": 37.5,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Levantamento terra",
+          "grupo": "posterior",
+          "repsMin": 5,
+          "repsMax": 8,
+          "series": [
+            {
+              "reps": 6,
+              "cargaKg": 67.5,
+              "rpe": 8.5
+            },
+            {
+              "reps": 6,
+              "cargaKg": 67.5,
+              "rpe": 8.5
+            },
+            {
+              "reps": 5,
+              "cargaKg": 67.5,
+              "rpe": 9.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-12-11",
+      "duracaoMin": 62,
+      "met": 6,
+      "exercicios": [
+        {
+          "nome": "Agachamento livre",
+          "grupo": "pernas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 42.5,
+              "rpe": 7.5
+            },
+            {
+              "reps": 12,
+              "cargaKg": 42.5,
+              "rpe": 7.5
+            },
+            {
+              "reps": 12,
+              "cargaKg": 42.5,
+              "rpe": 8.0
+            }
+          ]
+        },
+        {
+          "nome": "Supino reto",
+          "grupo": "peito",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 10,
+              "cargaKg": 32.5,
+              "rpe": 8.5
+            },
+            {
+              "reps": 9,
+              "cargaKg": 32.5,
+              "rpe": 8.5
+            },
+            {
+              "reps": 8,
+              "cargaKg": 32.5,
+              "rpe": 9.0
+            }
+          ]
+        },
+        {
+          "nome": "Remada curvada",
+          "grupo": "costas",
+          "repsMin": 8,
+          "repsMax": 12,
+          "series": [
+            {
+              "reps": 12,
+              "cargaKg": 37.5,
+              "rpe": 8
+            },
+            {
+              "reps": 11,
+              "cargaKg": 37.5,
+              "rpe": 8
+            },
+            {
+              "reps": 10,
+              "cargaKg": 37.5,
+              "rpe": 8.5
+            }
+          ]
+        },
+        {
+          "nome": "Levantamento terra",
+          "grupo": "posterior",
+          "repsMin": 5,
+          "repsMax": 8,
+          "series": [
+            {
+              "reps": 5,
+              "cargaKg": 70,
+              "rpe": 9
+            },
+            {
+              "reps": 4,
+              "cargaKg": 70,
+              "rpe": 9
+            },
+            {
+              "reps": 4,
+              "cargaKg": 70,
+              "rpe": 9.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
